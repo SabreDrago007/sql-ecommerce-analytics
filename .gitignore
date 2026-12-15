@@ -1,0 +1,7 @@
+.env
+*.csv
+*.dump
+*.backup
+*.sqlite
+*.db
+
